@@ -1,0 +1,38 @@
+Maya Rao
+Frontend Developer | Hyderabad, India
+maya.rao@example.com | github.com/example | linkedin.com/in/example
+EDUCATION
+B.Tech in Computer Science | Example Institute of Technology | 2023–2027
+Relevant coursework: Data Structures, Web Development, Database Systems
+PROFESSIONAL SUMMARY
+Computer science student with a strong focus on building responsive web interfaces using React and JavaScript. Familiar with REST APIs and accessible form design through academic projects.
+TECHNICAL SKILLS
+Frontend: HTML, CSS, JavaScript, React
+Tools: Git, GitHub, Chrome DevTools, Figma
+Testing: React Testing Library, Jest
+Database: SQL (basic)
+PROJECTS
+Campus Placement Dashboard
+Tech: React, JavaScript, CSS, REST APIs
+• Built a dashboard in order to help students filter placement records by department and graduation year.
+• Designed loading, error and empty states for student search results.
+• Created reusable chart components to compare placement rates across 5 departments.
+• Tested filters against a sample dataset of 250 student records.
+Study Room Booking
+Tech: React, CSS, Jest
+• Implemented a calendar that is used to display available rooms and time slots.
+• Added keyboard navigation and clear labels to the booking form.
+• Wrote a total of 12 tests for date selection, validation and booking confirmation.
+Course Catalog
+Tech: HTML, CSS, JavaScript
+• Built a responsive course directory with search and subject filters.
+• Used browser storage to retain bookmarked courses between sessions.
+INTERNSHIPS
+Frontend Intern | Example Studio | May 2026 – July 2026
+• Assisted the design team with updating form layouts for mobile screens.
+• Reproduced layout bugs and documented steps for the development team.
+• Checked form labels and keyboard focus across 6 screens.
+CERTIFICATIONS
+Web Accessibility Fundamentals | Example Learning Center | 2026
+ACHIEVEMENTS
+Presented the placement dashboard at the college project showcase in 2026.
