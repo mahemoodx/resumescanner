@@ -38,7 +38,10 @@ export function start() {
         !["/semantic", "/review", "/rewrite"].includes(req.url) ||
         req.method !== "POST" ||
         req.headers["content-type"] !== "application/json" ||
-        req.headers.origin !== "http://" + req.headers.host
+        req.headers.origin !== (
+  process.env.RENDER_EXTERNAL_URL ||
+  "http://" + req.headers.host
+)
       )
         return reply(403, {});
       if (!key && req.url !== "/semantic")
@@ -97,7 +100,7 @@ export function start() {
         reply(e.status === 429 ? 429 : 502, detail);
       }
     })
-    .listen(5000, "127.0.0.1", () => {
+    .listen(process.env.PORT || 5000, "0.0.0.0", () => {
       console.log("Open http://127.0.0.1:5000");
       console.log(
         key
